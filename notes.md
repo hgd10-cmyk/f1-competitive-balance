@@ -10,7 +10,7 @@ Three races are credited to two winners, because drivers shared a car mid-race:
 | 1956 | Argentine GP | Musso, Fangio | Ferrari |
 | 1957 | British GP | Brooks, Moss | Vanwall |
 
-**Decision (proposed, confirm):** count both drivers as winners, matching the official record. Each shared win has one team, so team-level winner counts are unaffected.
+**Decision:** count both drivers as winners, matching the official record. Each shared win has one team, so team-level winner counts are unaffected.
 
 ## Team lineage (`data/lineage.csv`)
 
